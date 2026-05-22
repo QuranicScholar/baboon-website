@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sacred One — House of Delacroix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <span class="nav-house">House of Delacroix</span>
+  <span class="nav-lot">Lot № 001 · Sacred Artifacts</span>
+  <span class="nav-est">Est. MCMXII</span>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-content">
+    <p class="eyebrow">EXCEPTIONAL PROVENANCE · AUTHENTICATED 1921</p>
+
+    <div class="baboon-wrap">
+      <div class="baboon-glow"></div>
+      <svg class="baboon-svg" viewBox="0 0 500 620" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="bgGlow" cx="50%" cy="46%" r="60%">
+            <stop offset="0%" stop-color="#1f1609"/>
+            <stop offset="100%" stop-color="#040302"/>
+          </radialGradient>
+          <radialGradient id="headGrad" cx="48%" cy="36%" r="58%">
+            <stop offset="0%" stop-color="#4e3e22"/>
+            <stop offset="55%" stop-color="#2e2218"/>
+            <stop offset="100%" stop-color="#130e0a"/>
+          </radialGradient>
+          <radialGradient id="faceGrad" cx="50%" cy="42%" r="55%">
+            <stop offset="0%" stop-color="#a08868"/>
+            <stop offset="50%" stop-color="#7a6248"/>
+            <stop offset="100%" stop-color="#4a3828"/>
+          </radialGradient>
+          <linearGradient id="furBody" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#3d2f1a"/>
+            <stop offset="60%" stop-color="#1e1810"/>
+            <stop offset="100%" stop-color="#0e0b08"/>
+          </linearGradient>
+          <linearGradient id="plinthGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#140f09"/>
+            <stop offset="35%" stop-color="#2e2015"/>
+            <stop offset="65%" stop-color="#241810"/>
+            <stop offset="100%" stop-color="#100d08"/>
+          </linearGradient>
+          <radialGradient id="eyeGrad" cx="32%" cy="28%" r="65%">
+            <stop offset="0%" stop-color="#f0e0c0"/>
+            <stop offset="18%" stop-color="#c4913a"/>
+            <stop offset="52%" stop-color="#2a1a08"/>
+            <stop offset="100%" stop-color="#060403"/>
+          </radialGradient>
+          <radialGradient id="spotlight" cx="50%" cy="12%" r="65%">
+            <stop offset="0%" stop-color="#c4913a" stop-opacity="0.12"/>
+            <stop offset="100%" stop-color="#c4913a" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="vignette" cx="50%" cy="50%" r="68%">
+            <stop offset="35%" stop-color="transparent"/>
+            <stop offset="100%" stop-color="#020201" stop-opacity="0.96"/>
+          </radialGradient>
+          <filter id="furFx" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="2" result="n"/>
+            <feColorMatrix type="saturate" values="0" in="n" result="gn"/>
+            <feBlend in="SourceGraphic" in2="gn" mode="multiply" result="t"/>
+            <feComposite in="t" in2="SourceGraphic" operator="in"/>
+          </filter>
+        </defs>
+
+        <!-- Background -->
+        <rect width="500" height="620" fill="url(#bgGlow)"/>
+        <rect width="500" height="620" fill="url(#spotlight)"/>
+
+        <!-- Plinth -->
+        <path d="M148,510 L352,510 L374,578 L126,578 Z" fill="url(#plinthGrad)"/>
+        <line x1="148" y1="510" x2="352" y2="510" stroke="#3a2c18" stroke-width="1.5" opacity="0.7"/>
+        <path d="M150,513 L350,513" stroke="#5a4020" stroke-width="0.8" opacity="0.35"/>
+        <rect x="188" y="534" width="124" height="23" rx="1" fill="#1c1408" stroke="#c4913a" stroke-width="0.75" opacity="0.88"/>
+        <text x="250" y="550" font-family="serif" font-size="6.5" fill="#c4913a" text-anchor="middle" letter-spacing="2.8">SPECIMEN · N&#186; 001</text>
+        <!-- Plinth shadow top -->
+        <path d="M148,510 L352,510 Q340,518 250,520 Q160,518 148,510Z" fill="#080604" opacity="0.4"/>
+
+        <!-- Body / Shoulders -->
+        <path d="M150,503 Q118,488 112,447 Q108,406 142,389 Q177,372 250,368 Q323,372 358,389 Q392,406 388,447 Q382,488 350,503 Q305,518 250,518 Q195,518 150,503 Z" fill="url(#furBody)" filter="url(#furFx)"/>
+        <!-- Shoulder fur wisps -->
+        <path d="M112,442 Q102,426 106,406 Q120,393 142,394" stroke="#3d2f1a" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.75"/>
+        <path d="M388,442 Q398,426 394,406 Q380,393 358,394" stroke="#3d2f1a" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.75"/>
+        <!-- Chest divide -->
+        <path d="M238,372 Q249,360 250,355 Q251,360 262,372" stroke="#140e08" stroke-width="3" fill="none" opacity="0.5"/>
+
+        <!-- Neck -->
+        <path d="M209,373 Q226,354 250,350 Q274,354 291,373 L297,402 Q273,394 250,394 Q227,394 203,402 Z" fill="#261b12" filter="url(#furFx)"/>
+
+        <!-- Head main -->
+        <ellipse cx="250" cy="268" rx="112" ry="120" fill="url(#headGrad)" filter="url(#furFx)"/>
+
+        <!-- Crown fur tufts -->
+        <path d="M198,150 Q210,132 221,149" stroke="#3a2c18" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M220,146 Q238,124 250,143" stroke="#3a2c18" stroke-width="8" fill="none" stroke-linecap="round"/>
+        <path d="M250,143 Q264,127 273,146" stroke="#3a2c18" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M272,149 Q285,137 293,153" stroke="#3a2c18" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M204,157 Q218,143 229,156" stroke="#2a2010" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+        <!-- Ears -->
+        <ellipse cx="140" cy="255" rx="22" ry="26" fill="#201810"/>
+        <ellipse cx="140" cy="255" rx="13" ry="16" fill="#2e2218" opacity="0.9"/>
+        <ellipse cx="360" cy="255" rx="22" ry="26" fill="#201810"/>
+        <ellipse cx="360" cy="255" rx="13" ry="16" fill="#2e2218" opacity="0.9"/>
+
+        <!-- Face skin -->
+        <ellipse cx="250" cy="287" rx="72" ry="90" fill="url(#faceGrad)"/>
+
+        <!-- Brow ridge (heavy, defining) -->
+        <path d="M188,218 Q213,204 250,209 Q287,204 312,218" stroke="#0d0a07" stroke-width="17" fill="none" stroke-linecap="round"/>
+        <path d="M190,220 Q214,210 250,214 Q286,210 310,220" stroke="#3d2f1a" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.5"/>
+        <path d="M196,225 Q218,217 250,220 Q282,217 304,225" stroke="#080605" stroke-width="3" fill="none" opacity="0.6"/>
+
+        <!-- Cheek ridges (mandrill characteristic — left) -->
+        <path d="M195,247 Q188,264 188,280 Q189,292 199,298" stroke="#b87d28" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.8"/>
+        <path d="M200,247 Q193,264 193,280 Q194,292 203,298" stroke="#d4a84a" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.65"/>
+        <path d="M204,247 Q197,264 197,280 Q198,292 207,298" stroke="#8a1212" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.55"/>
+        <!-- Cheek ridges (right — mirrored) -->
+        <path d="M305,247 Q312,264 312,280 Q311,292 301,298" stroke="#b87d28" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.8"/>
+        <path d="M300,247 Q307,264 307,280 Q306,292 297,298" stroke="#d4a84a" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.65"/>
+        <path d="M296,247 Q303,264 303,280 Q302,292 293,298" stroke="#8a1212" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.55"/>
+
+        <!-- Eye sockets -->
+        <ellipse cx="214" cy="248" rx="25" ry="21" fill="#100c08" opacity="0.78"/>
+        <ellipse cx="286" cy="248" rx="25" ry="21" fill="#100c08" opacity="0.78"/>
+        <!-- Iris / eye -->
+        <circle cx="214" cy="248" r="17" fill="url(#eyeGrad)"/>
+        <circle cx="286" cy="248" r="17" fill="url(#eyeGrad)"/>
+        <!-- Pupils -->
+        <circle cx="214" cy="248" r="9" fill="#060403"/>
+        <circle cx="286" cy="248" r="9" fill="#060403"/>
+        <!-- Glass highlights (taxidermy) -->
+        <circle cx="207" cy="241" r="4.5" fill="white" opacity="0.62"/>
+        <circle cx="279" cy="241" r="4.5" fill="white" opacity="0.62"/>
+        <circle cx="218" cy="244" r="2" fill="white" opacity="0.24"/>
+        <circle cx="290" cy="244" r="2" fill="white" opacity="0.24"/>
+        <!-- Eye rims -->
+        <circle cx="214" cy="248" r="17" fill="none" stroke="#1a1208" stroke-width="2" opacity="0.85"/>
+        <circle cx="286" cy="248" r="17" fill="none" stroke="#1a1208" stroke-width="2" opacity="0.85"/>
+
+        <!-- Muzzle / snout -->
+        <path d="M225,268 Q236,262 250,262 Q264,262 275,268 L280,334 Q271,358 250,365 Q229,358 220,334 Z" fill="#6a5038" opacity="0.87"/>
+        <!-- Nose ridge (dark center) -->
+        <path d="M248,263 L252,263 L257,332 Q253,357 250,365 Q247,357 243,332 Z" fill="#3d2018" opacity="0.72"/>
+        <!-- Nose stripe (crimson — mandrill) -->
+        <path d="M249,265 L251,265 Q254,296 253,330 L250,343 L247,330 Q246,296 249,265 Z" fill="#8b1515" opacity="0.62"/>
+        <!-- Nose tip -->
+        <path d="M231,330 Q250,341 269,330 Q271,345 250,351 Q229,345 231,330 Z" fill="#2e1e12"/>
+        <!-- Nostrils -->
+        <ellipse cx="241" cy="338" rx="7" ry="5.5" fill="#150e08"/>
+        <ellipse cx="259" cy="338" rx="7" ry="5.5" fill="#150e08"/>
+        <ellipse cx="239" cy="336" rx="2.5" ry="2" fill="#3d2818" opacity="0.55"/>
+        <ellipse cx="257" cy="336" rx="2.5" ry="2" fill="#3d2818" opacity="0.55"/>
+
+        <!-- Mouth -->
+        <path d="M226,352 Q238,347 250,348 Q262,347 274,352 Q270,368 250,371 Q230,368 226,352 Z" fill="#4a3220" opacity="0.9"/>
+        <path d="M232,360 Q250,364 268,360" stroke="#201208" stroke-width="2.5" fill="none"/>
+        <!-- Chin tuft -->
+        <path d="M228,369 Q250,381 272,369 Q265,390 250,395 Q235,390 228,369 Z" fill="#322515" filter="url(#furFx)"/>
+
+        <!-- Lighting: key light on forehead -->
+        <ellipse cx="250" cy="183" rx="65" ry="48" fill="#c4913a" opacity="0.058"/>
+        <ellipse cx="202" cy="288" rx="36" ry="42" fill="#c4913a" opacity="0.028"/>
+        <ellipse cx="298" cy="288" rx="36" ry="42" fill="#c4913a" opacity="0.028"/>
+
+        <!-- Atmospheric dust motes -->
+        <circle cx="140" cy="122" r="1.5" fill="#c4913a" opacity="0.3"/>
+        <circle cx="376" cy="96" r="1" fill="#c4913a" opacity="0.22"/>
+        <circle cx="416" cy="192" r="1.8" fill="#c4913a" opacity="0.18"/>
+        <circle cx="88" cy="308" r="1.2" fill="#c4913a" opacity="0.2"/>
+        <circle cx="448" cy="342" r="2" fill="#c4913a" opacity="0.14"/>
+        <circle cx="70" cy="172" r="1" fill="#c4913a" opacity="0.25"/>
+        <circle cx="432" cy="88" r="1.2" fill="#c4913a" opacity="0.17"/>
+        <circle cx="56" cy="422" r="1.5" fill="#c4913a" opacity="0.12"/>
+
+        <!-- Vignette -->
+        <rect width="500" height="620" fill="url(#vignette)"/>
+      </svg>
+    </div>
+
+    <h1>THE SACRED ONE</h1>
+    <p class="hero-sub">Mandrillus sphinx · Ritual Taxidermy · Memphis, c. 1890</p>
+    <div class="hero-scroll">↓</div>
+  </div>
+</section>
+
+<!-- ═══ AUCTION ═══ -->
+<section id="auction" class="reveal">
+  <div class="inner">
+    <span class="eyebrow">LIVE AUCTION</span>
+    <div class="auction-grid">
+      <div class="auction-left">
+        <p class="bid-label">Current Bid</p>
+        <div class="bid-amount" id="bid-display">£ 847,000</div>
+        <p class="bid-holder" id="bid-holder">Anonymous Bidder · 2 minutes ago</p>
+        <div class="countdown" id="countdown">
+          <div><span id="cd-d">02</span><label>Days</label></div>
+          <div><span id="cd-h">14</span><label>Hrs</label></div>
+          <div><span id="cd-m">33</span><label>Min</label></div>
+          <div><span id="cd-s">09</span><label>Sec</label></div>
+        </div>
+        <button class="bid-btn" id="bid-btn">Place Bid &mdash; £ 870,000</button>
+        <p class="bid-note">Reserve met &nbsp;·&nbsp; Increments of £23,000</p>
+      </div>
+      <div class="auction-right">
+        <p class="bids-title">Recent Bids</p>
+        <ul id="bids-list">
+          <li class="current"><span>Anonymous Bidder</span><span>£847,000</span><time>2 min ago</time></li>
+          <li><span>House of Grimaldi</span><span>£820,000</span><time>14 min ago</time></li>
+          <li><span>Mr. K.</span><span>£795,000</span><time>28 min ago</time></li>
+          <li><span>Estate of V. Harrow</span><span>£770,000</span><time>1 hr ago</time></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROVENANCE ═══ -->
+<section id="provenance" class="reveal">
+  <div class="inner prov-inner">
+    <span class="eyebrow">PROVENANCE &amp; SACRED HISTORY</span>
+    <h2>Of Ancient Rite<br><em>&amp; Sacred Keeping</em></h2>
+    <hr class="rule">
+    <div class="prov-text">
+      <p>Recovered from the private collection of Sir Edmund Harrow following the dissolution of his Cairo estate in 1921, this specimen bears the unmistakable markings of ritual preservation practiced by the Brotherhood of Thoth — a secretive order operating along the Nile Delta between 1830 and 1920.</p>
+      <p>The taxidermy is attributed to the Viennese house of Köhler &amp; Sohn, whose work for colonial expeditions remains unmatched. The mandrill's posture — eyes open, gaze fixed above the horizon — was deliberate: believed to anchor the soul as eternal guardian of the threshold between worlds.</p>
+      <blockquote>
+        "He watches not the room, but what lies beyond it."
+        <cite>— E. Harrow, letter to Lord Ashbury, 1909</cite>
+      </blockquote>
+    </div>
+    <div class="prov-meta">
+      <div><span>Specimen</span><span>Mandrillus sphinx, adult male</span></div>
+      <div><span>Origin</span><span>Nile Delta, Egypt, c. 1890</span></div>
+      <div><span>Taxidermist</span><span>Köhler &amp; Sohn, Vienna</span></div>
+      <div><span>Authentication</span><span>Sotheby's Verified, 2019</span></div>
+      <div><span>Catalogue</span><span>HDC-2024-001</span></div>
+      <div><span>Estimate</span><span>£700,000 — £1,200,000</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section id="gallery" class="reveal">
+  <div class="inner">
+    <span class="eyebrow">SPECIMEN DETAILS</span>
+    <div class="gallery-grid">
+      <div class="g-panel">
+        <div class="g-visual v-eyes"></div>
+        <div class="g-info">
+          <span class="g-num">01</span>
+          <strong>Glass Eyes</strong>
+          <p>Hand-blown Viennese ocular glass, c. 1891. Original amber iris pigmentation intact.</p>
+        </div>
+      </div>
+      <div class="g-panel">
+        <div class="g-visual v-marks"></div>
+        <div class="g-info">
+          <span class="g-num">02</span>
+          <strong>Sacred Markings</strong>
+          <p>Ritual ochre and lapis pigments, applied post-preservation. Brotherhood provenance confirmed.</p>
+        </div>
+      </div>
+      <div class="g-panel">
+        <div class="g-visual v-plinth"></div>
+        <div class="g-info">
+          <span class="g-num">03</span>
+          <strong>Mounting Plinth</strong>
+          <p>Ebonised walnut with inlaid brass inscription: "He who guards the in-between."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="inner footer-inner">
+    <div class="footer-name">House of Delacroix</div>
+    <div class="footer-details">
+      <span>12 St. James's Place, London</span>
+      <span>Lot № 001 · Closes 23 May 2026, 18:00 GMT</span>
+      <span>© 2026 House of Delacroix Ltd. · Buyer's premium 25%</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
